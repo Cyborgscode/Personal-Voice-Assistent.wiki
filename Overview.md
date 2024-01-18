@@ -26,7 +26,7 @@ Clustercontrol is automatic, for all configured clients. They need different bit
 
 ## Basics
 
-basic voice functions are:
+basic voice functions are: 
 
 - Play music / control the player
 - View videos / control the player
@@ -39,6 +39,8 @@ basic voice functions are:
 - observe and read emails in IMAP mailbox(es)
 - CalDav and CardDav support
 - Websearch
+
+186 configured commands atm. ( 18.1.2024 )
 
 ## Text-to-Speech Systems
 
