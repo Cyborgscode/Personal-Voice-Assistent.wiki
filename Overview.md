@@ -32,6 +32,7 @@ basic voice functions are:
 - View videos / control the player
 - Search for files and open them
 - Weatherservice
+- Reminders
 - Start and Stop Apps
 - dictate emails which are delivered via Thunderbird.
 - Take telephone calls via SIP via Twinkle
@@ -39,6 +40,7 @@ basic voice functions are:
 - observe and read emails in IMAP mailbox(es)
 - CalDav and CardDav support
 - Websearch
+
 
 186 configured commands atm. ( 18.1.2024 )
 
